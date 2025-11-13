@@ -1,0 +1,30 @@
+{
+  "name": "encrypted-secret-messages",
+  "version": "1.0.0",
+  "description": "Encrypted Secret Messages dApp using Zama FHEVM",
+  "private": true,
+  "workspaces": [
+    "contracts",
+    "frontend"
+  ],
+  "scripts": {
+    "compile": "cd contracts && npm run compile",
+    "test": "cd contracts && npm run test",
+    "deploy:devnet": "cd contracts && npm run deploy:devnet",
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "lint": "cd frontend && npm run lint"
+  },
+  "keywords": [
+    "zama",
+    "fhevm",
+    "blockchain",
+    "encryption",
+    "dapp"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@fhevm/solidity": "^0.9.0"
+  }
+}
